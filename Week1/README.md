@@ -1,72 +1,41 @@
-# Week 1 — Graphs, BFS & DFS
+# Week 1 — Tools for Basic Graph Problems
 
-## 1. Introduction to Graphs
-- What is a graph?
-- Nodes and edges
-- Cycles, Paths
-- Directed vs Undirected graphs
-- Weighted vs Unweighted graphs
+## 1. Graph Representations
+- Representing graphs in code (using Python lists, dicts, and sets — see the C++ → Python cheatsheet)
+- Adjacency Matrix (`[[0] * n for _ in range(n)]`)
+- Adjacency List (`[[] for _ in range(n)]`)
+- Space and Time Complexity trade-offs
+- Choosing the right representation for sparse vs dense graphs
 
-## 2. Graph Representations
-- Adjacency Matrix
-- Adjacency List
-- Space and Time Complexity
+## 2. Breadth-First Search (BFS) & Depth-First Search (DFS)
+- Queue-based traversal using `collections.deque` (BFS)
+- Level-order exploration and shortest paths in unweighted graphs
+- Recursive DFS (and setting `sys.setrecursionlimit(10**6)` to avoid stack overflow on deep graphs)
+- Iterative DFS using an explicit stack (`list`)
+- Connected components and cycle detection
+- BFS vs DFS: differences, complexity analysis, and when to use which approach
 
-## 3. Breadth First Search, Depth First Search, BFS vs DFS
-- Queue-based traversal
-- Level-order exploration
-- Shortest path in unweighted graphs
-- Recursive DFS
-- Iterative DFS using stack
-- Traversal properties and applications
-- Differences
-- Complexity analysis
-- When to use which approach
+## 3. 🌟 Bonus: Disjoint Set Union (DSU)
+- Union-Find data structure overview
+- `find` and `union` operations
+- Path Compression optimization
+- Union by Rank / Size optimization
+- Time complexity (amortized inverse Ackermann) and dynamic connectivity applications
 
----
-
-# Learning Objectives
-
+## Learning Objectives
 By the end of this week, students should be able to:
-- Understand graph structures
-- Represent graphs efficiently
-- Implement BFS and DFS
-- Analyze traversal complexity
-- Solve basic graph traversal problems
+- Represent graphs efficiently in Python using adjacency lists and matrices
+- Implement BFS and DFS (both recursively and iteratively) without hitting Python recursion/mutability pitfalls
+- Analyze time and space complexity of graph traversals
+- Solve foundational graph problems such as connected components, cycle detection, and unweighted shortest paths
+- *(Bonus)* Implement DSU with path compression and union by rank/size to track connected components dynamically
 
----
+## Resources
+- **C++ → Python** [`cheatsheet`](../Resources/cpp_to_python_cheatsheet.pdf) : Syntax, containers (`deque`, `list`, `set`, `dict`), and Python pitfalls for graph implementations
+- **Competitive Programmer’s Handbook** [`(CPH)`](../Resources/CPH.pdf) : Chapters 11 & 12 (Graphs & Graph Traversal), Chapter 15.2 (Union-Find Structure)
 
-# Resources
-- Chapter 1,2,4,11,12 from [CP Handbook](https://github.com/Vivek-commits135/Soc-2026-The-Optimal-Odessey/blob/main/Resources/cp_handbook.pdf).
-
----
-# Additional Resources
-- Chapter 22 (Pg no:587-611) from the book [Introduction to Algorithms](https://github.com/Vivek-commits135/Soc-2026-The-Optimal-Odessey/blob/main/Resources/Cormen%20Introduction%20to%20Algorithms.pdf)
-
----
-## Problems to be submitted
-
-
-- [Counting Rooms](https://cses.fi/problemset/task/1192/)
-- [Building Roads](https://cses.fi/problemset/task/1666/)
-- [Message Route](https://cses.fi/problemset/task/1667/)
-- [Labyrinth](https://cses.fi/problemset/task/1193/)
-- [Building Teams](https://cses.fi/problemset/task/1668/)
-- [Round Trip](https://cses.fi/problemset/task/1669/)
-- [Monsters](https://cses.fi/problemset/task/1194/)
-- [Round Trip II](https://cses.fi/problemset/task/1678/)
-- [Game Routes](https://cses.fi/problemset/task/1681)
----
-
-## Optional Problems
-
-- [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/)
-- [Fox And Two Dots](https://codeforces.com/contest/510/problem/B)
-- [Ice Cave](https://codeforces.com/contest/540/problem/C)
-- [Kefa and Park](https://codeforces.com/contest/580/problem/C)
-- [Party](https://codeforces.com/contest/115/problem/A)
-- [Mahmoud and Ehab and the bipartiteness](https://codeforces.com/contest/862/problem/B)
----
+## Additional Resources
+- **Introduction to Algorithms** [`(CLRS)`](../Resources/Cormen%20Introduction%20to%20algorithms.pdf) : Chapter 22: Elementary Graph Algorithms (pp. 589–611) & Chapter 21: Data Structures for Disjoint Sets (pp. 561–572)
 
 Useful extensions while solving codeforces problems: [Competitive Companion](https://chromewebstore.google.com/detail/competitive-companion/cjnmckjndlpiamhfimnnjmnckgghkjbl?hl=en-GB&utm_source=ext_sidebar)
 ## ❗️ Note
